@@ -478,3 +478,182 @@ html, body {
 .sim-btn:hover {
   background: #1e293b;
 }
+
+/* Commuter Panel */
+.corridor-select {
+  width: 100%;
+  padding: 9px 10px;
+  border-radius: 8px;
+  border: 1.5px solid #cbd5e1;
+  margin-bottom: 9px;
+  font-size: 0.84rem;
+  background: #fff;
+}
+
+.transit-list {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.transit-item {
+  border: 1px solid #e2e8f0;
+  border-radius: var(--radius-md);
+  padding: 10px 12px;
+  font-size: 0.8rem;
+  background: #ffffff;
+  box-shadow: var(--shadow-sm);
+}
+
+.transit-top {
+  display: flex;
+  justify-content: space-between;
+  font-weight: 700;
+  margin-bottom: 4px;
+}
+
+.locate-btn {
+  margin-top: 6px;
+  background: var(--light-blue-bg);
+  color: var(--primary-blue);
+  border: 1px solid var(--light-blue-border);
+  padding: 5px 9px;
+  border-radius: 6px;
+  font-size: 0.73rem;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.locate-btn:hover {
+  background: #dbeafe;
+}
+
+/* Warning Summary Card */
+.incident-card {
+  background: #f8fafc;
+  border: 1px solid #cbd5e1;
+  border-radius: var(--radius-md);
+  padding: 12px 13px;
+  font-size: 0.82rem;
+}
+
+.incident-card.empty {
+  color: var(--text-muted);
+  text-align: center;
+  line-height: 1.4;
+}
+
+.sev-pill {
+  display: inline-block;
+  padding: 4px 8px;
+  border-radius: 5px;
+  font-size: 0.71rem;
+  font-weight: 800;
+  margin-bottom: 6px;
+}
+
+.sev-high {
+  background: #fee2e2;
+  color: #b91c1c;
+}
+
+.sev-mod {
+  background: #ffedd5;
+  color: #c2410c;
+}
+
+.incident-card h4 {
+  font-size: 0.94rem;
+  margin-bottom: 6px;
+  color: var(--text-dark);
+}
+
+.incident-card p {
+  margin-bottom: 4px;
+  color: #334155;
+}
+
+/* Bottom-Right Legend */
+.map-legend {
+  position: absolute;
+  bottom: 26px;
+  right: 14px;
+  background: var(--surface-white);
+  backdrop-filter: blur(8px);
+  padding: 11px 14px;
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-lg);
+  z-index: 1000;
+  font-size: 0.75rem;
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.legend-title {
+  font-weight: 800;
+  margin-bottom: 2px;
+  color: var(--text-dark);
+}
+
+.dot, .line {
+  display: inline-block;
+  margin-right: 7px;
+  vertical-align: middle;
+}
+
+.dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+}
+
+.dot.gps {
+  background: var(--primary-blue);
+  border: 2px solid #93c5fd;
+}
+
+.dot.red { background: #dc2626; }
+.dot.orange { background: #f97316; }
+
+.line {
+  width: 16px;
+  height: 4px;
+  border-radius: 2px;
+}
+
+.line.blue { background: #2563eb; }
+.line.green { background: #16a34a; }
+
+@media (max-width: 768px) {
+  .floating-panel {
+    width: calc(100% - 20px);
+    left: 10px;
+    top: auto;
+    bottom: 10px;
+    max-height: 52%;
+  }
+  .map-legend {
+    top: 10px;
+    bottom: auto;
+    right: 10px;
+  }
+}
+
+.detour-preview-btn {
+  margin-top: 8px;
+  width: 100%;
+  padding: 8px 10px;
+  background: #16a34a;
+  color: #ffffff;
+  border: none;
+  border-radius: 6px;
+  font-size: 0.78rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+.detour-preview-btn:hover {
+  background: #15803d;
+}
