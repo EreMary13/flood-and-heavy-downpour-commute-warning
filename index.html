@@ -1,11 +1,56 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=m "", initial-scale=1.0">
-    <title>Document</title>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Northern Mindanao Flood & Heavy Downpour Commute Warning</title>
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" crossorigin="" />
+  <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
-    
+
+  <!-- Blue Top Live OpenWeather & Flood Status Banner -->
+  <header class="top-banner" id="top-banner">
+    <div class="banner-content">
+      <span class="alert-pill" id="banner-badge">LIVE REGION X</span>
+      <p id="banner-text">Connecting to OpenWeatherMap live feed for Northern Mindanao...</p>
+    </div>
+  </header>
+
+  <div class="map-wrapper">
+    <!-- 1. MAP: Leaflet + OpenStreetMap with visible attribution -->
+    <div id="map"></div>
+
+    <!-- Floating Left Control Panel -->
+    <aside class="floating-panel">
+      <div class="panel-header">
+        <div>
+          <h1>Region X Flood Watch</h1>
+          <p class="panel-subtitle">Heavy Downpour & Commute Advisory</p>
+        </div>
+        <span class="region-tag">Northern Mindanao</span>
+      </div>
+
+      <!-- 4. INTERACTION: POV Toggle Switch -->
+      <div class="pov-toggle" role="group" aria-label="User View Toggle">
+        <button type="button" id="btn-driver" class="pov-btn active">🚗 Driver View</button>
+        <button type="button" id="btn-commuter" class="pov-btn">🚌 Commuter View</button>
+      </div>
+
+      <!-- 3. WEATHER: Live OpenWeather Card -->
+      <div class="weather-widget" id="weather-widget">
+        <div class="weather-header">
+          <span class="weather-label">☁️ OPENWEATHER LIVE</span>
+          <span id="weather-loc-name" class="weather-loc">Puerto / Sayre Hwy</span>
+        </div>
+        <div id="weather-body" class="weather-body">
+          <div class="loader-row"><span class="spinner"></span> Fetching live OpenWeather data...</div>
+        </div>
+      </div>
+    </aside>
+  </div>
+
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" crossorigin=""></script>
+  <script src="script.js"></script>
 </body>
 </html>
