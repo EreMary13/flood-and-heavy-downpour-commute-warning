@@ -327,3 +327,154 @@ html, body {
   text-decoration: underline;
   font-size: 0.75rem;
 }
+
+/* Search Form */
+.search-form {
+  display: flex;
+  gap: 7px;
+}
+
+.search-form input {
+  flex: 1;
+  padding: 9px 12px;
+  border: 1.5px solid #cbd5e1;
+  border-radius: 8px;
+  font-size: 0.86rem;
+  transition: border-color 0.2s;
+}
+
+.search-form input:focus {
+  outline: none;
+  border-color: var(--primary-blue);
+}
+
+.search-form input.invalid {
+  border-color: #dc2626;
+  background: #fef2f2;
+}
+
+.search-form button {
+  padding: 9px 18px;
+  background: var(--primary-blue);
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.search-form button:hover {
+  background: #1e40af;
+}
+
+.search-form button:disabled {
+  background: #94a3b8;
+  cursor: not-allowed;
+}
+
+.input-error {
+  color: #b91c1c;
+  font-size: 0.75rem;
+  font-weight: 600;
+  margin-top: 5px;
+}
+
+.preset-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-top: 9px;
+}
+
+.chip {
+  background: #f8fafc;
+  border: 1px solid #cbd5e1;
+  padding: 5px 10px;
+  border-radius: 999px;
+  font-size: 0.73rem;
+  font-weight: 500;
+  cursor: pointer;
+  color: #334155;
+  transition: all 0.15s ease;
+}
+
+.chip:hover {
+  background: var(--light-blue-bg);
+  border-color: var(--primary-blue);
+  color: var(--primary-blue);
+}
+
+/* Route Distance & Status Box */
+.status-box {
+  margin-top: 11px;
+  padding: 11px 13px;
+  border-radius: var(--radius-md);
+  font-size: 0.83rem;
+  line-height: 1.45;
+}
+
+.status-box.loading {
+  background: #f1f5f9;
+  border: 1px solid #cbd5e1;
+  color: #334155;
+}
+
+.status-box.safe {
+  background: #dcfce7;
+  border: 1px solid #86efac;
+  color: #14532d;
+}
+
+.status-box.detour {
+  background: #fef3c7;
+  border: 1px solid #fcd34d;
+  color: #78350f;
+}
+
+.status-box.blocked {
+  background: #fee2e2;
+  border: 1px solid #fca5a5;
+  color: #7f1d1d;
+}
+
+.distance-badges {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-bottom: 7px;
+}
+
+.dist-pill {
+  display: inline-block;
+  padding: 3px 8px;
+  border-radius: 5px;
+  font-size: 0.74rem;
+  font-weight: 800;
+  background: rgba(255, 255, 255, 0.75);
+  border: 1px solid rgba(0, 0, 0, 0.1);
+}
+
+.dist-pill.green {
+  background: #16a34a;
+  color: #ffffff;
+  border: none;
+}
+
+.sim-btn {
+  margin-top: 9px;
+  width: 100%;
+  padding: 9px;
+  background: #0f172a;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  font-size: 0.8rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.sim-btn:hover {
+  background: #1e293b;
+}
